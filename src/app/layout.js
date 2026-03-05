@@ -1,16 +1,16 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Beril Berekhya | AI Engineer & Full-Stack Developer",
+  title: "Beril Berekhya | AI Engineer & Software Engineer",
   description: "1st Summa Cum Laude Informatics Graduate from ITENAS. Bridging advanced Artificial Intelligence with robust Web Development.",
   openGraph: {
     title: "Beril Berekhya | Portfolio",
     description: "Explore the engineering portfolio of Beril Berekhya. Featuring AI models, computer vision APIs, and full-stack web applications.",
-    url: "https://beril-portfolio.vercel.app",
+    url: "https://beril-porto.vercel.app/",
     siteName: "Beril Berekhya Portfolio",
     images: [
       {
-        url: "/profil.png",
+        url: "/faceweb.png",
         width: 800,
         height: 800,
         alt: "Beril Berekhya Profile",
